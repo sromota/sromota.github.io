@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pl" data-lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Akronim projektu] – Wyniki i publikacje</title>
+<!--
+  PODSTRONA: WYNIKI I PUBLIKACJE.
+  Każdy wpis to <li class="output-item" data-type="...">.
+  Dozwolone data-type (muszą pasować do filtrów): articles, reports, conferences, outreach.
+-->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#content"><span lang="pl">Przejdź do treści</span><span lang="en">Skip to content</span></a>
+
+<div class="top-menu">
+  <div class="container">
+    <a href="#"><span lang="pl">Strona wydziału</span><span lang="en">Faculty website</span></a>
+    <a href="#"><span lang="pl">Strona uczelni</span><span lang="en">University website</span></a>
+    <span class="sep"></span>
+    <button type="button" id="fs-minus" aria-label="Zmniejsz czcionkę / Smaller text">A−</button>
+    <button type="button" id="fs-reset" aria-label="Domyślny rozmiar / Default size">A</button>
+    <button type="button" id="fs-plus" aria-label="Zwiększ czcionkę / Larger text">A+</button>
+    <button type="button" id="hc-toggle" aria-label="Wysoki kontrast / High contrast" title="Wysoki kontrast / High contrast">◐</button>
+    <span class="sep"></span>
+    <span class="lang-switch">
+      <button type="button" data-set-lang="pl" aria-pressed="true">PL</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </span>
+  </div>
+</div>
+
+<header class="logo-wrapper">
+  <div class="container">
+    <div class="logo-slot logo-uw">[Logo uczelni]</div>
+    <div class="logo-slot logo-faculty">[Logo wydziału]</div>
+    <div class="logo-slot logo-project">[Logo projektu]</div>
+  </div>
+</header>
+
+<nav class="main-nav" id="mainNav" aria-label="Menu główne">
+  <div class="container">
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    <ul>
+      <li><a href="index.html"><span lang="pl">O projekcie</span><span lang="en">About</span></a></li>
+      <li><a href="zespol.html"><span lang="pl">Zespół</span><span lang="en">Team</span></a></li>
+      <li><a href="wyniki.html" class="active" aria-current="page"><span lang="pl">Wyniki i publikacje</span><span lang="en">Results &amp; publications</span></a></li>
+      <li><a href="respondenci.html"><span lang="pl">Dla respondentów</span><span lang="en">For participants</span></a></li>
+      <li><a href="kontakt.html"><span lang="pl">Kontakt</span><span lang="en">Contact</span></a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="content">
+
+<div class="page-title">
+  <div class="container">
+    <h1><span lang="pl">Wyniki i publikacje</span><span lang="en">Results &amp; publications</span></h1>
+    <p><span lang="pl">[Krótki wstęp: gdzie można znaleźć efekty projektu.]</span><span lang="en">[Short intro: where to find the project outputs.]</span></p>
+  </div>
+</div>
+
+<section class="block">
+  <div class="container">
+
+    <div class="tabs" role="tablist" id="outputTabs">
+      <button role="tab" aria-selected="true" data-filter="all"><span lang="pl">Wszystko</span><span lang="en">All</span></button>
+      <button role="tab" aria-selected="false" data-filter="articles"><span lang="pl">Artykuły i monografie</span><span lang="en">Articles &amp; books</span></button>
+      <button role="tab" aria-selected="false" data-filter="reports"><span lang="pl">Raporty i dane</span><span lang="en">Reports &amp; data</span></button>
+      <button role="tab" aria-selected="false" data-filter="conferences"><span lang="pl">Konferencje</span><span lang="en">Conferences</span></button>
+      <button role="tab" aria-selected="false" data-filter="outreach"><span lang="pl">Popularyzacja</span><span lang="en">Outreach</span></button>
+    </div>
+
+    <ul class="output-list" id="outputList">
+      <li class="output-item" data-type="articles">
+        <div class="year">[RRRR]</div>
+        <div>
+          <h3><a href="#">[Tytuł artykułu lub rozdziału]</a></h3>
+          <p>[Autorzy] · [Czasopismo / wydawnictwo]</p>
+          <p><span class="tag"><span lang="pl">Artykuł</span><span lang="en">Article</span></span><span class="tag">DOI</span><span class="tag">Open Access</span></p>
+        </div>
+      </li>
+      <li class="output-item" data-type="reports">
+        <div class="year">[RRRR]</div>
+        <div>
+          <h3><a href="#">[Tytuł raportu lub zbioru danych]</a></h3>
+          <p>[Autorzy] · [Repozytorium / wydawca]</p>
+          <p><span class="tag"><span lang="pl">Raport</span><span lang="en">Report</span></span><span class="tag"><span lang="pl">Dane</span><span lang="en">Dataset</span></span></p>
+        </div>
+      </li>
+      <li class="output-item" data-type="conferences">
+        <div class="year">[RRRR]</div>
+        <div>
+          <h3><a href="#">[Tytuł wystąpienia, panelu lub konferencji]</a></h3>
+          <p>[Autorzy / prelegenci] · [Nazwa konferencji, miejsce, data]</p>
+          <p><span class="tag"><span lang="pl">Konferencja</span><span lang="en">Conference</span></span></p>
+        </div>
+      </li>
+      <li class="output-item" data-type="outreach">
+        <div class="year">[RRRR]</div>
+        <div>
+          <h3><a href="#">[Tytuł wydarzenia, wywiadu lub materiału]</a></h3>
+          <p>[Miejsce / medium] · [Data]</p>
+          <p><span class="tag"><span lang="pl">Popularyzacja</span><span lang="en">Outreach</span></span></p>
+        </div>
+      </li>
+    </ul>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="funding">
+    <div class="container">
+      <div class="logo-slot">[Logo grantodawcy]</div>
+      <p style="margin:0;flex:1;min-width:260px">
+        <span lang="pl">[Standardowa nota o finansowaniu wymagana przez grantodawcę, np. „Projekt finansowany ze środków … nr umowy …”.]</span>
+        <span lang="en">[Standard funding acknowledgement required by the funder, e.g. “This project is funded by … grant no. …”.]</span>
+      </p>
+    </div>
+  </div>
+  <div class="footer-main">
+    <div class="container">
+      <div>
+        <h4>[Akronim projektu]</h4>
+        <p><span lang="pl">[Pełna nazwa projektu]</span><span lang="en">[Full project title]</span></p>
+      </div>
+      <div>
+        <h4><span lang="pl">Adres</span><span lang="en">Address</span></h4>
+        <p>[Nazwa wydziału]<br>[Nazwa uczelni]<br>[ul. Przykładowa 1, 00-000 Miasto]</p>
+      </div>
+      <div>
+        <h4><span lang="pl">Kontakt</span><span lang="en">Contact</span></h4>
+        <p><a href="mailto:projekt@uczelnia.pl">projekt@uczelnia.pl</a></p>
+        <p><a href="#"><span lang="pl">Deklaracja dostępności</span><span lang="en">Accessibility statement</span></a></p>
+        <p><a href="#"><span lang="pl">Polityka prywatności</span><span lang="en">Privacy policy</span></a></p>
+        <div class="social" style="margin-top:10px">
+          <a href="#" aria-label="Facebook" title="Facebook">f</a>
+          <a href="#" aria-label="LinkedIn" title="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">© <span id="year">2026</span> [Akronim projektu] · <span lang="pl">Strona WWW:</span><span lang="en">Website:</span> [osoba odpowiedzialna]</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pl" data-lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Akronim projektu] – O projekcie</title>
+<!--
+  STRONA GŁÓWNA (O PROJEKCIE)
+  Każdy tekst ma wersje <span lang="pl"> i <span lang="en">: edytuj obie.
+  Nagłówek (do </nav>) i stopka (od <footer>) są takie same na wszystkich podstronach:
+  po zmianie skopiuj je do pozostałych plików.
+  Logotypy: podmień ramki .logo-slot na <img> z oficjalnymi znakami.
+  Na stronie głównej nie ma logo projektu w nagłówku: jest ono w grafice pod menu (.hero-art).
+-->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#content"><span lang="pl">Przejdź do treści</span><span lang="en">Skip to content</span></a>
+
+<div class="top-menu">
+  <div class="container">
+    <a href="#"><span lang="pl">Strona wydziału</span><span lang="en">Faculty website</span></a>
+    <a href="#"><span lang="pl">Strona uczelni</span><span lang="en">University website</span></a>
+    <span class="sep"></span>
+    <button type="button" id="fs-minus" aria-label="Zmniejsz czcionkę / Smaller text">A−</button>
+    <button type="button" id="fs-reset" aria-label="Domyślny rozmiar / Default size">A</button>
+    <button type="button" id="fs-plus" aria-label="Zwiększ czcionkę / Larger text">A+</button>
+    <button type="button" id="hc-toggle" aria-label="Wysoki kontrast / High contrast" title="Wysoki kontrast / High contrast">◐</button>
+    <span class="sep"></span>
+    <span class="lang-switch">
+      <button type="button" data-set-lang="pl" aria-pressed="true">PL</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </span>
+  </div>
+</div>
+
+<header class="logo-wrapper">
+  <div class="container">
+    <div class="logo-slot logo-uw">[Logo uczelni]</div>
+    <div class="logo-slot logo-faculty">[Logo wydziału]</div>
+  </div>
+</header>
+
+<nav class="main-nav" id="mainNav" aria-label="Menu główne">
+  <div class="container">
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    <ul>
+      <li><a href="index.html" class="active" aria-current="page"><span lang="pl">O projekcie</span><span lang="en">About</span></a></li>
+      <li><a href="zespol.html"><span lang="pl">Zespół</span><span lang="en">Team</span></a></li>
+      <li><a href="wyniki.html"><span lang="pl">Wyniki i publikacje</span><span lang="en">Results &amp; publications</span></a></li>
+      <li><a href="respondenci.html"><span lang="pl">Dla respondentów</span><span lang="en">For participants</span></a></li>
+      <li><a href="kontakt.html"><span lang="pl">Kontakt</span><span lang="en">Contact</span></a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="content">
+
+<!--
+  GRAFIKA NA CAŁĄ SZEROKOŚĆ STRONY (pod menu).
+  Po przygotowaniu grafiki zamień cały blok <div class="hero-banner">...</div> na:
+  <img src="baner.png" alt="[opis grafiki]" style="display:block;width:100%;height:auto">
+  Zalecane proporcje ok. 4,6 : 1 (np. 3840 × 840 px), jak baner w Abortion Figurations.
+-->
+<div class="hero-banner">
+  <span lang="pl">[Miejsce na grafikę z logo projektu, rozciągniętą na całą szerokość strony · np. 3840 × 840 px]</span>
+  <span lang="en">[Placeholder for a full-width graphic with the project logo · e.g. 3840 × 840 px]</span>
+</div>
+
+<section class="block">
+  <div class="container grid-main">
+    <div>
+      <h2><span lang="pl">[Pełna nazwa projektu]</span><span lang="en">[Full project title]</span></h2>
+
+      <div lang="pl">
+        <p>[Akapit otwierający: problem badawczy, kontekst i znaczenie tematu. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]</p>
+        <p>[Akapit o zakresie i podejściu: jakie zjawiska, grupy lub środowiska związane z grami wideo są badane, jakimi metodami (jakościowymi, ilościowymi, mieszanymi).]</p>
+      </div>
+      <div lang="en">
+        <p>[Opening paragraph: research problem, context and significance. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]</p>
+        <p>[Paragraph on scope and approach: which phenomena, groups or communities related to video games are studied, and with which methods (qualitative, quantitative, mixed).]</p>
+      </div>
+
+      <div class="figure-slot">
+        <span lang="pl">[Miejsce na schemat lub infografikę projektu]</span>
+        <span lang="en">[Placeholder for a project diagram or infographic]</span>
+      </div>
+
+      <h3><span lang="pl">Cele badawcze</span><span lang="en">Research objectives</span></h3>
+      <ul lang="pl">
+        <li>[Cel 1]</li>
+        <li>[Cel 2]</li>
+        <li>[Cel 3]</li>
+      </ul>
+      <ul lang="en">
+        <li>[Objective 1]</li>
+        <li>[Objective 2]</li>
+        <li>[Objective 3]</li>
+      </ul>
+
+      <p>
+        <a class="btn" href="#"><span lang="pl">Prezentacja projektu (PDF)</span><span lang="en">Project presentation (PDF)</span></a>
+      </p>
+    </div>
+
+    <aside class="side" aria-label="Informacje o projekcie">
+      <h3><span lang="pl">Informacje podstawowe</span><span lang="en">Key facts</span></h3>
+      <ul class="facts">
+        <li><strong><span lang="pl">Kierownik projektu</span><span lang="en">Principal investigator</span></strong>[Imię i nazwisko, tytuł]</li>
+        <li><strong><span lang="pl">Realizacja</span><span lang="en">Duration</span></strong>[RRRR–RRRR]</li>
+        <li><strong><span lang="pl">Finansowanie</span><span lang="en">Funding</span></strong>[Instytucja, program, numer grantu]</li>
+        <li><strong><span lang="pl">Jednostka</span><span lang="en">Host unit</span></strong>[Wydział / Katedra]</li>
+      </ul>
+
+      <div class="social" aria-label="Media społecznościowe">
+        <a href="#" aria-label="Facebook" title="Facebook">f</a>
+        <a href="#" aria-label="LinkedIn" title="LinkedIn">in</a>
+      </div>
+
+      <!--
+        PRZEWIJANY KONTENER NA FEED.
+        Facebook: wklej poniżej oficjalną wtyczkę Page Plugin (podmień NAZWA_STRONY na adres strony projektu):
+        <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FNAZWA_STRONY&tabs=timeline&width=300&height=420&small_header=true&adapt_container_width=true&hide_cover=true&show_facepile=false" title="Facebook" loading="lazy" scrolling="yes" allowfullscreen="true"></iframe>
+        Następnie usuń <div class="feed-placeholder">. LinkedIn nie ma oficjalnej wtyczki z feedem profilu;
+        można osadzać pojedyncze posty (opcja „Embed this post”) albo użyć zewnętrznego widgetu.
+      -->
+      <div class="feed" aria-label="Feed z mediów społecznościowych">
+        <div class="feed-placeholder">
+          <span lang="pl">[Miejsce na przewijany feed z Facebooka / LinkedIna]</span>
+          <span lang="en">[Placeholder for a scrollable Facebook / LinkedIn feed]</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="funding">
+    <div class="container">
+      <div class="logo-slot">[Logo grantodawcy]</div>
+      <p style="margin:0;flex:1;min-width:260px">
+        <span lang="pl">[Standardowa nota o finansowaniu wymagana przez grantodawcę, np. „Projekt finansowany ze środków … nr umowy …”.]</span>
+        <span lang="en">[Standard funding acknowledgement required by the funder, e.g. “This project is funded by … grant no. …”.]</span>
+      </p>
+    </div>
+  </div>
+  <div class="footer-main">
+    <div class="container">
+      <div>
+        <h4>[Akronim projektu]</h4>
+        <p><span lang="pl">[Pełna nazwa projektu]</span><span lang="en">[Full project title]</span></p>
+      </div>
+      <div>
+        <h4><span lang="pl">Adres</span><span lang="en">Address</span></h4>
+        <p>[Nazwa wydziału]<br>[Nazwa uczelni]<br>[ul. Przykładowa 1, 00-000 Miasto]</p>
+      </div>
+      <div>
+        <h4><span lang="pl">Kontakt</span><span lang="en">Contact</span></h4>
+        <p><a href="mailto:projekt@uczelnia.pl">projekt@uczelnia.pl</a></p>
+        <p><a href="#"><span lang="pl">Deklaracja dostępności</span><span lang="en">Accessibility statement</span></a></p>
+        <p><a href="#"><span lang="pl">Polityka prywatności</span><span lang="en">Privacy policy</span></a></p>
+        <div class="social" style="margin-top:10px">
+          <a href="#" aria-label="Facebook" title="Facebook">f</a>
+          <a href="#" aria-label="LinkedIn" title="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">© <span id="year">2026</span> [Akronim projektu] · <span lang="pl">Strona WWW:</span><span lang="en">Website:</span> [osoba odpowiedzialna]</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
